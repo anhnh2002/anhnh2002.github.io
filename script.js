@@ -14,6 +14,7 @@ document.addEventListener('DOMContentLoaded', function() {
         main: '#main',
         news: '#main',
         publications: '#publications',
+        bugs: '#bugs',
         projects: '#projects',
         funding: '#funding',
         contact: '#contact'

@@ -13,6 +13,7 @@
         <nav class="tab-nav">
             <a href="#main" class="tab active">Main</a>
             <a href="#publications" class="tab">Publications</a>
+            <a href="#bugs" class="tab">Selected Bugs</a>
             <a href="#projects" class="tab">Projects</a>
             <a href="#funding" class="tab">Funding</a>
             <a href="#contact" class="tab">Contact</a>
@@ -42,7 +43,7 @@
                     </div>
                 </div>
                 <div class="profile-right">
-                    <p>My current main research interests lie in <strong>AI for Software Development</strong> (AI4Code, AI4Software), as well as <strong>Large Language Models</strong> and <strong>Agentic Systems</strong>. I'm currently conducting research under the guidance of <a href="https://xuanbachle.github.io/" target="_blank">Prof. Bach Le</a> and <a href="https://bdqnghi.github.io/" target="_blank">Dr. Nghi D. Q. Bui</a> at <a href="https://www.fpt-aicenter.com/" target="_blank">FPT Software AI Center</a>. I graduated early with an excellent Bachelor's degree in Computer Science from <a href="https://hust.edu.vn/" target="_blank">Hanoi University of Science and Technology</a>. My research focuses on developing algorithms to train and fine-tune Large Language Models for code, and exploring agentic systems for Software Engineering tasks.</p>
+                    <p>My current main research interests lie in <strong>AI for Software Development</strong> (AI4Code, AI4SE), <strong>Software Reliability &amp; Security</strong>, and <strong>Agentic Systems</strong> for complex, low-level software. I'm currently conducting research under the guidance of <a href="https://xuanbachle.github.io/" target="_blank">Prof. Bach Le</a> and <a href="https://bdqnghi.github.io/" target="_blank">Dr. Nghi D. Q. Bui</a> at <a href="https://www.fpt-aicenter.com/" target="_blank">FPT Software AI Center</a>. I graduated early with an excellent Bachelor's degree in Computer Science from <a href="https://hust.edu.vn/" target="_blank">Hanoi University of Science and Technology</a>. My research focuses on LLM-driven and agentic techniques for code generation, repository-scale understanding, C-to-Rust migration, and vulnerability detection in real-world systems. To date, I have discovered and patched <strong>8 upstream bugs accepted into the Linux kernel</strong> across filesystems, networking, block, and driver subsystems, with 5 additional patches currently under upstream review (see <a href="#bugs">Selected Bugs</a>).</p>
 
                     <div class="positions-box">
                         <p><strong>Positions:</strong> I am currently looking for <strong>PhD opportunities in Computer Science</strong> for the next academic cycle, with research interests in AI for Software Engineering, particularly foundation models for code, autonomous coding agents, and long-horizon software evolution.</p>
@@ -58,10 +59,7 @@
                 <h2>News</h2>
                 <ul class="news-list">
                     <li>
-                        <strong>Nov 2026:</strong> Our paper <em>"GeoDPO: Geometric Token Importance for Stable LLM Alignment"</em> has been accepted at <strong>EACL 2027</strong>!
-                    </li>
-                    <li>
-                        <strong>Oct 2026:</strong> Our paper <em>"Enhancing Few-shot Continual Relation Extraction via Pairwise Augmentation and Guided Sharpness-Aware Optimization"</em> has been published in the journal <strong>Artificial Intelligence (AIJ)</strong>!
+                        <strong>Dec 2026:</strong> 8 of my bug-fix patches have been accepted into the <strong>Linux kernel</strong> (2 merged into mainline 7.4 and 6 queued in subsystem trees / <code>linux-next</code> across SMB, devlink, SPI, OCFS2, IPMI, NBD, and PA-RISC), with 5 additional patches under upstream review. [<a href="#bugs">Details</a>]
                     </li>
                     <li>
                         <strong>Aug 2026:</strong> Our paper <em>"Beyond Repository Boundaries: Cross-Repository Graph Retrieval for Code Generation"</em> has been accepted at <strong>Findings of EMNLP 2026</strong>!
@@ -203,6 +201,82 @@
                         </div>
                     </li>
                 </ul>
+            </section>
+
+            <hr>
+
+            <!-- Selected Bugs Section -->
+            <section id="bugs" class="bugs-section">
+                <h2>Selected Bugs</h2>
+                <p class="bugs-intro">
+                    Real-world bugs I have discovered, analyzed, and patched in the <strong>Linux kernel</strong> (8 patches accepted upstream: 2 merged into mainline and 6 queued in subsystem trees / <code>linux-next</code>):
+                </p>
+                <ul class="bugs-list">
+                    <li>
+                        <code class="bug-subject">smb: client: fix shift of SID authority[0] in sid_to_key_str()</code> —
+                        <span class="bug-status bug-status-mainline">Mainline (Linux 7.4-rc6)</span>
+                        <span class="bug-links">
+                            [<a href="https://lore.kernel.org/all/20261202-kbug-l990-v1-1-0f894e0f1d77@gmail.com/" target="_blank" rel="noopener noreferrer">Patch</a>]
+                            [<a href="https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=b2599ac91a8f489e7c65e3adf999d48cf060173b" target="_blank" rel="noopener noreferrer">Commit</a>]
+                        </span>
+                    </li>
+                    <li>
+                        <code class="bug-subject">devlink: fix bus name copy size in notify filter set</code> —
+                        <span class="bug-status bug-status-mainline">Mainline (Linux 7.4-rc7)</span>
+                        <span class="bug-links">
+                            [<a href="https://lore.kernel.org/all/20261201-kbug-l1233-v1-1-e42766f6d4d9@gmail.com/" target="_blank" rel="noopener noreferrer">Patch</a>]
+                            [<a href="https://git.kernel.org/netdev/net/c/4f9ee510c55e" target="_blank" rel="noopener noreferrer">Commit</a>]
+                        </span>
+                    </li>
+                    <li>
+                        <code class="bug-subject">spi: spi-pci1xxxx: Fix out-of-bounds spi_int[] access in PIO ISR</code> —
+                        <span class="bug-status">Accepted (spi/for-7.5, linux-next)</span>
+                        <span class="bug-links">
+                            [<a href="https://lore.kernel.org/all/20261129-kbug-l032-v1-1-1d8c3bde584e@gmail.com/" target="_blank" rel="noopener noreferrer">Patch</a>]
+                            [<a href="https://git.kernel.org/broonie/spi/c/90604af82e4c" target="_blank" rel="noopener noreferrer">Commit</a>]
+                        </span>
+                    </li>
+                    <li>
+                        <code class="bug-subject">ocfs2: respect the destination layout when remapping inline data</code> —
+                        <span class="bug-status">Accepted (-mm, linux-next, Cc: stable)</span>
+                        <span class="bug-links">
+                            [<a href="https://lore.kernel.org/all/20261206-kbug-l1981-v1-1-88598e038644@gmail.com/" target="_blank" rel="noopener noreferrer">Patch</a>]
+                        </span>
+                    </li>
+                    <li>
+                        <code class="bug-subject">smb: client: use the primary server's netns for secondary channels</code> —
+                        <span class="bug-status">Accepted (cifs-next, Cc: stable)</span>
+                        <span class="bug-links">
+                            [<a href="https://lore.kernel.org/all/20261207-kbug-l1982-v1-1-146737074688@gmail.com/" target="_blank" rel="noopener noreferrer">Patch</a>]
+                            [<a href="https://git.manguebit.org/linux.git/commit/?h=cifs-next&amp;id=e5fa230832afb2920d90a51a01d3b2bf54b0979d" target="_blank" rel="noopener noreferrer">Commit</a>]
+                        </span>
+                    </li>
+                    <li>
+                        <code class="bug-subject">ipmi:msghandler: Put the interface on the BMC changed retry</code> —
+                        <span class="bug-status">Accepted (ipmi/for-next, linux-next)</span>
+                        <span class="bug-links">
+                            [<a href="https://lore.kernel.org/all/20261203-kbug-l1316-v1-1-233b33545491@gmail.com/" target="_blank" rel="noopener noreferrer">Patch</a>]
+                        </span>
+                    </li>
+                    <li>
+                        <code class="bug-subject">nbd: use sysfs_emit() in backend_show()</code> —
+                        <span class="bug-status">Accepted (block, linux-next)</span>
+                        <span class="bug-links">
+                            [<a href="https://lore.kernel.org/all/20261201-kbug-l951-v1-1-dd4985088130@gmail.com/" target="_blank" rel="noopener noreferrer">Patch</a>]
+                            [<a href="https://git.kernel.org/pub/scm/linux/kernel/git/axboe/linux.git/commit/?id=c47a6596d8be8f6e79418d7fdd37510a1540cfa2" target="_blank" rel="noopener noreferrer">Commit</a>]
+                        </span>
+                    </li>
+                    <li>
+                        <code class="bug-subject">parisc: pci-dma: Handle allocation failures in arch_dma_alloc()</code> —
+                        <span class="bug-status">Accepted (linux-next)</span>
+                        <span class="bug-links">
+                            [<a href="https://lore.kernel.org/all/20261127-kbug-l001-v1-1-db0b44ec71d5@gmail.com/" target="_blank" rel="noopener noreferrer">Patch</a>]
+                        </span>
+                    </li>
+                </ul>
+                <p class="bugs-review-note">
+                    <strong>Under upstream review (5 patches):</strong> fixes in <code>perf trace</code> (heap overflow on syscall alias expansion), <code>btrfs</code> (search ioctl buffer sizing), <code>scsi/target</code> (configfs output bounds), <code>ceph</code> (uninitialized bytes in NFS snapshot file handles), and <code>vlan</code> (MACsec offload metadata flag inheritance).
+                </p>
             </section>
 
             <hr>

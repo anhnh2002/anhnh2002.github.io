@@ -44,7 +44,7 @@ a:hover {
 
 .tab {
     display: inline-block;
-    padding: 6px 24px;
+    padding: 6px 18px;
     border: 1px solid #999;
     border-bottom: none;
     background: #eee;
@@ -334,6 +334,59 @@ h2 {
 
 .pub-links a {
     color: #00c;
+}
+
+/* Selected Bugs Section */
+.bugs-intro,
+.bugs-review-note {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.bugs-review-note {
+    margin-top: 10px;
+    color: #333;
+}
+
+.bugs-list {
+    list-style: disc;
+    padding-left: 22px;
+}
+
+.bugs-list li {
+    margin-bottom: 8px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.bug-subject {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 13px;
+    font-weight: 600;
+    color: #111;
+}
+
+.bugs-intro code,
+.bugs-review-note code,
+.news-list code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 13px;
+}
+
+.bug-status {
+    font-size: 13px;
+    font-weight: bold;
+    color: #047857;
+}
+
+.bug-status-mainline {
+    color: #900;
+}
+
+.bug-links {
+    margin-left: 4px;
+    white-space: nowrap;
 }
 
 /* Projects and Funding Sections */
