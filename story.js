@@ -1,4 +1,4 @@
-/* ===== Story version — immersive 3D background + scroll animations + tilt + lightbox ===== */
+/* ===== Story version: immersive 3D background + scroll animations + tilt + lightbox ===== */
 (function () {
     'use strict';
 
@@ -211,7 +211,7 @@
 
         /* ----- Dimensional code ribbons, preserving the existing code-rain idea ----- */
         var codeRibbons = new THREE.Group();
-        var codeLabels = ['const mind = learn();', 'ANH :: AI × SE', 'CodeWiki', 'RustPrint', 'C → Rust', 'LLM.agent()', '01 { } </>', 'reason → act'];
+        var codeLabels = ['const mind = learn();', 'ANH :: AI × SE', 'CodeWiki', 'TranslateAnything', 'Doc-IR', 'LLM.agent()', '01 { } </>', 'reason → act'];
         var ribbonCount = compact ? 8 : 16;
         for (var r = 0; r < ribbonCount; r++) {
             var label = makeLabel(codeLabels[r % codeLabels.length], r % 3 === 0 ? '#0e9c90' : '#315fae', 0.72 + Math.random() * 0.35);
